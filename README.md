@@ -10,7 +10,7 @@ I am a software engineer at Amdocs, working on telecommunications SaaS within an
 
 | Project | Focus | Status |
 |---|---|---|
-| [UBS Finder](#ubs-finder) | Geospatial applications and APIs | Production application |
+| [UBS Finder](#ubs-finder) | Geospatial applications and APIs | Deployed demonstration |
 | [Toca do Jota](#toca-do-jota) | Full-stack product engineering | Production application |
 | [AgentForge](#agentforge) | Developer tooling and orchestration | Experimental |
 | [SocialForge and LinkedIn Executor](#socialforge-and-linkedin-executor) | Reliable external integrations | LinkedIn validated; broader framework in development |
@@ -36,7 +36,30 @@ flowchart LR
 
 **Stack:** TypeScript, React, Material UI, Google Maps, Express, Firebase.
 
-**Role:** Independent developer. Production status is based on the author's project history; no usage metrics are claimed.
+**Role:** Independent developer. Deployed demonstration for Piracicaba; no usage metrics or official municipal endorsement are claimed.
+
+<!-- visual-evidence:UBS Finder:start -->
+### Live demonstration
+
+[Open UBS Finder](https://ubs-finder.web.app/principal) — a deployed demonstration for Piracicaba, São Paulo, Brazil, rather than an official nationwide healthcare service.
+
+| Postal code search | Map result |
+|---|---|
+| ![Postal code search](assets/ubs-finder/postal-code-search.webp) | ![Illustrative map result](assets/ubs-finder/map-result.webp) |
+
+<details>
+<summary>Validation and application scope</summary>
+
+| Geocoding error feedback | Municipality validation |
+|---|---|
+| ![Geocoding error feedback](assets/ubs-finder/geocoding-error.webp) | ![Municipality validation](assets/ubs-finder/municipality-validation.webp) |
+
+![About the demonstration](assets/ubs-finder/about.webp)
+
+</details>
+
+The screenshots illustrate the interface and its error feedback; they do not certify the accuracy of the displayed healthcare data.
+<!-- visual-evidence:UBS Finder:end -->
 
 ## Toca do Jota
 
@@ -60,6 +83,26 @@ flowchart TD
 **Stack:** React, TypeScript, Material UI, Express, Firebase, Jest.
 
 **Role:** Independent developer.
+
+<!-- visual-evidence:Toca do Jota:start -->
+### Live demonstration
+
+[Open Toca do Jota](https://tocadojota.com.br/inicio)
+
+#### Public-facing application
+
+![Public website and featured content](assets/toca-do-jota/homepage.webp)
+
+| Article reading interface | Content discovery cards |
+|---|---|
+| ![Article reading interface](assets/toca-do-jota/article-view.webp) | ![Content discovery cards](assets/toca-do-jota/content-catalog.webp) |
+
+#### Content management system
+
+| Administration dashboard | Content submission form and related links |
+|---|---|
+| ![Administration dashboard](assets/toca-do-jota/admin-dashboard.webp) | ![Content submission form](assets/toca-do-jota/content-editor.webp) |
+<!-- visual-evidence:Toca do Jota:end -->
 
 ## AgentForge
 
