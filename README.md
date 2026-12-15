@@ -114,6 +114,15 @@ flowchart LR
 
 **Status:** Historical project. No current deployment or credential validity is claimed. Source link intentionally omitted pending a security review.
 
+### Project demonstration
+
+**2gether — Chat Game Bot** is the original Android prototype. Its cooperative game concept uses a conversational bot to introduce challenges for participants.
+
+- [Original project page and historical Android build on itch.io](https://joaoffmarques.itch.io/2gether-chat-game)
+- [Watch the original demonstration video](https://www.youtube.com/watch?v=ptchkf5zhtU)
+
+The original build is historical; current compatibility and service availability have not been verified.
+
 ## Bula
 
 **Challenge:** Support an undergraduate academic group with a medication information application.
